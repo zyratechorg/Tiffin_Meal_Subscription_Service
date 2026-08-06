@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TiffinBox | Home-Cooked Tiffin & Meal Subscriptions</title>
+    <meta name="description"
+        content="Subscribe to TiffinBox and receive fresh, warm, healthy, home-cooked meals delivered daily. Choose your cuisine and dietary preferences.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i data-lucide="cooking-pot"></i>
+                TiffinBox
+            </a>
+            <nav class="nav-links">
+                <a href="index.html" class="active">Home 1</a>
+                <a href="home2.html">Home 2</a>
+                <a href="shop.html">Daily Menu</a>
+                <a href="plans.html">Meal Plans</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="dashboard.html">Dashboard</a>
+            </nav>
+            <div class="header-actions">
+                <button id="rtl-toggle" class="btn btn-outline"
+                    style="padding: 0.5rem 1rem; font-size: 0.8rem;">RTL</button>
+                <button id="theme-toggle" class="toggle-btn" title="Toggle Theme">
+                    <i data-lucide="moon"></i>
+                </button>
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <button id="mobile-menu-btn" class="toggle-btn mobile-only" title="Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu">
+        <nav class="mobile-nav-links">
+            <a href="index.html" class="active">Home 1</a>
+            <a href="home2.html">Home 2</a>
+            <a href="shop.html">Daily Menu</a>
+            <a href="plans.html">Meal Plans</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="dashboard.html">Dashboard</a>
+
+            <a href="login.html">Login</a>
+        </nav>
+    </div>
+
+    <!-- HERO: Home 1 – Split Layout with Rotating Headline -->
+    <section class="h1-hero" id="home1-hero">
+      <!-- Floating leaf particles -->
+      <div class="leaf-field" aria-hidden="true">
+        <span class="leaf">🌿</span><span class="leaf">🍃</span><span class="leaf">🌱</span>
+        <span class="leaf">🌿</span><span class="leaf">🍃</span><span class="leaf">🌱</span>
+        <span class="leaf">🌿</span><span class="leaf">🍃</span>
+      </div>
+
+      <!-- Gradient mesh blobs -->
+      <div class="h1-blob h1-blob1" aria-hidden="true"></div>
+      <div class="h1-blob h1-blob2" aria-hidden="true"></div>
+
+      <div class="container h1-hero-inner">
+        <!-- LEFT: Text Content -->
+        <div class="h1-text-col">
+          <div class="h1-badge">🚀 Now delivering in 12 cities</div>
+
+          <h1 class="h1-heading">
+            <span class="h1-line1 split-reveal">Homestyle Meals,</span><br>
+            <span class="h1-rotate-wrap">
+              <span class="h1-static">Always</span>
+              <span class="h1-rotator" id="h1Rotator">
+                <span class="h1-word active">Fresh.</span>
+                <span class="h1-word">Healthy.</span>
+                <span class="h1-word">Warm.</span>
+                <span class="h1-word">Yours.</span>
+              </span>
+            </span>
+          </h1>
+
+          <p class="h1-sub">
+            Expert home chefs cook nutritious, hygienic tiffins tailored to your dietary preferences — delivered warm to your door or desk every day.
+          </p>
+
+          <div class="h1-cta-row">
+            <a href="plans.html" class="btn btn-primary btn-lg h1-magnet">Explore Plans</a>
+            <a href="shop.html" class="btn h1-ghost-btn btn-lg h1-magnet">Browse Menu →</a>
+          </div>
+
+          <!-- Trust bar -->
+          <div class="h1-trust">
+            <div class="h1-trust-item">
+              <span class="h1-trust-num" data-count="10000">0</span><span>+</span>
+              <small>Happy Subscribers</small>
+            </div>
+            <div class="h1-trust-divider"></div>
+            <div class="h1-trust-item">
+              <span class="h1-trust-num" data-count="50">0</span><span>+</span>
+              <small>Home Chefs</small>
+            </div>
+            <div class="h1-trust-divider"></div>
+            <div class="h1-trust-item">
+              <span class="h1-trust-num" data-count="98">0</span><span>%</span>
+              <small>On-time Delivery</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: Visual Stack -->
+        <div class="h1-visual-col">
+          <!-- Main food image with floating effect -->
+          <div class="h1-img-wrap">
+            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&q=80&w=700"
+              alt="Paneer Thali" class="h1-main-img" loading="eager">
+            <!-- Steam SVG overlay -->
+            <svg class="h1-steam" viewBox="0 0 120 80" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path class="steam-path s1" d="M20 70 Q25 50 20 30 Q15 10 20 0" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="3" stroke-linecap="round"/>
+              <path class="steam-path s2" d="M50 70 Q55 48 50 28 Q45 8 50 0" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="3" stroke-linecap="round"/>
+              <path class="steam-path s3" d="M80 70 Q85 52 80 32 Q75 12 80 0" fill="none" stroke="rgba(255,255,255,0.50)" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <!-- Nutrition tag -->
+            <div class="h1-nutri-badge">
+              <span class="h1-nutri-icon">🥗</span>
+              <div><strong>485 kcal</strong><small>Balanced Meal</small></div>
+            </div>
+          </div>
+
+          <!-- Floating review card -->
+          <div class="h1-review-card h1-float-a">
+            <div class="h1-stars">★★★★★</div>
+            <p>"Feels exactly like mum's cooking!"</p>
+            <div class="h1-reviewer">
+              <img src="https://i.pravatar.cc/40?u=priya" alt="Priya">
+              <span>Priya S. — Mumbai</span>
+            </div>
+          </div>
+
+          <!-- Delivery scooter strip -->
+          <div class="h1-scooter-track" aria-hidden="true">
+            <div class="h1-road"></div>
+            <span class="h1-scooter">🛵</span>
+            <span class="h1-delivery-label">On the way! · Est. 12 min</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SVG wave divider -->
+      <svg class="h1-wave" viewBox="0 0 1440 90" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M0,40 C360,90 1080,0 1440,50 L1440,90 L0,90 Z" fill="var(--background)"/>
+      </svg>
+    </section>
+
+    <style>
+    /* ===== HOME 1 HERO ===== */
+    .h1-hero {
+      min-height: 100vh;
+      padding: 100px 0 0;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #f8faf5 0%, #e8f5e9 40%, #fff8e1 100%);
+    }
+    [data-theme="dark"] .h1-hero {
+      background: linear-gradient(135deg, #121212 0%, #1a2e1a 50%, #1e1a00 100%);
+    }
+
+    /* Blobs */
+    .h1-blob { position: absolute; border-radius: 50%; filter: blur(70px); opacity: 0.35; animation: blobMorph 8s ease-in-out infinite alternate; }
+    .h1-blob1 { width: 520px; height: 520px; background: radial-gradient(circle, #a5d6a7, #2E7D32); top: -100px; left: -100px; animation-delay: 0s; }
+    .h1-blob2 { width: 400px; height: 400px; background: radial-gradient(circle, #fff9c4, #FFB300); bottom: 60px; right: -80px; animation-delay: -4s; }
+    @keyframes blobMorph {
+      0%   { border-radius: 60% 40% 70% 30% / 50% 60% 40% 70%; transform: scale(1) rotate(0deg); }
+      100% { border-radius: 40% 60% 30% 70% / 70% 40% 60% 50%; transform: scale(1.1) rotate(15deg); }
+    }
+
+    /* Leaves */
+    .leaf-field { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
+    .leaf { position: absolute; font-size: clamp(1rem, 2vw, 1.6rem); opacity: 0; animation: leafFloat 12s ease-in-out infinite; }
+    .leaf:nth-child(1){left:5%;top:20%;animation-delay:0s;animation-duration:10s;}
+    .leaf:nth-child(2){left:15%;top:60%;animation-delay:1.5s;animation-duration:13s;}
+    .leaf:nth-child(3){left:80%;top:15%;animation-delay:3s;animation-duration:11s;}
+    .leaf:nth-child(4){left:90%;top:70%;animation-delay:0.5s;animation-duration:9s;}
+    .leaf:nth-child(5){left:45%;top:80%;animation-delay:2s;animation-duration:14s;}
+    .leaf:nth-child(6){left:70%;top:40%;animation-delay:4s;animation-duration:10s;}
+    .leaf:nth-child(7){left:30%;top:10%;animation-delay:1s;animation-duration:12s;}
+    .leaf:nth-child(8){left:55%;top:55%;animation-delay:3.5s;animation-duration:11s;}
+    @keyframes leafFloat {
+      0%   { transform: translate(0,0) rotate(0deg); opacity: 0; }
+      10%  { opacity: 0.7; }
+      50%  { transform: translate(20px,-50px) rotate(180deg); opacity: 0.5; }
+      90%  { opacity: 0.4; }
+      100% { transform: translate(-10px,-100px) rotate(360deg); opacity: 0; }
+    }
+
+    /* Inner layout */
+    .h1-hero-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; position: relative; z-index: 2; padding-bottom: 80px; }
+
+    /* Left col */
+    .h1-text-col { }
+    .h1-badge { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(46,125,50,0.12); color: var(--primary); border: 1px solid rgba(46,125,50,0.25); padding: 0.4rem 1rem; border-radius: 50px; font-size: 0.85rem; font-weight: 600; margin-bottom: 1.5rem; animation: fadeSlideUp 0.7s ease both; }
+    .h1-heading { font-family: 'Poppins', sans-serif; font-size: clamp(2.2rem, 4.5vw, 3.8rem); font-weight: 800; line-height: 1.15; margin-bottom: 1.5rem; animation: fadeSlideUp 0.8s ease 0.1s both; }
+    .h1-line1 { color: var(--text); }
+    .h1-rotate-wrap { display: flex; align-items: center; gap: 0.5rem; margin-top: 0.3rem; }
+    .h1-static { color: var(--text); }
+    .h1-rotator { position: relative; display: inline-block; min-width: 150px; height: 1.2em; overflow: hidden; }
+    .h1-word { position: absolute; left: 0; top: 0; color: var(--primary); font-style: italic; opacity: 0; transform: translateY(40px); transition: all 0.5s cubic-bezier(0.4,0,0.2,1); }
+    .h1-word.active { opacity: 1; transform: translateY(0); }
+    .h1-sub { font-family: 'Inter', sans-serif; font-size: 1.1rem; color: var(--text-muted); line-height: 1.75; margin-bottom: 2.5rem; max-width: 500px; animation: fadeSlideUp 0.8s ease 0.25s both; }
+    .h1-cta-row { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 2.5rem; animation: fadeSlideUp 0.8s ease 0.35s both; }
+    .h1-ghost-btn { background: transparent; border: 2px solid var(--primary); color: var(--primary); }
+    .h1-ghost-btn:hover { background: var(--primary); color: white; }
+    .h1-magnet { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+    .h1-magnet:hover { transform: scale(1.04) translateY(-2px); }
+
+    /* Trust bar */
+    .h1-trust { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; animation: fadeSlideUp 0.8s ease 0.45s both; }
+    .h1-trust-item { display: flex; flex-direction: column; }
+    .h1-trust-item span:first-child { font-family: 'Poppins', sans-serif; font-size: 1.5rem; font-weight: 800; color: var(--primary); }
+    .h1-trust-item small { font-size: 0.78rem; color: var(--text-muted); margin-top: 0.1rem; }
+    .h1-trust-divider { width: 1px; height: 36px; background: var(--border); }
+
+    /* Right col */
+    .h1-visual-col { position: relative; }
+    .h1-img-wrap { position: relative; display: inline-block; width: 100%; animation: floatY 5s ease-in-out infinite; }
+    @keyframes floatY { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-14px)} }
+    .h1-main-img { width: 100%; border-radius: 28px; box-shadow: 0 30px 80px rgba(46,125,50,0.22); object-fit: cover; max-height: 420px; display: block; }
+
+    /* Steam */
+    .h1-steam { position: absolute; top: -60px; left: 50%; transform: translateX(-50%); width: 120px; height: 80px; }
+    .steam-path { stroke-dasharray: 120; stroke-dashoffset: 120; animation: steamRise 3s ease-in-out infinite; }
+    .steam-path.s2 { animation-delay: 0.6s; }
+    .steam-path.s3 { animation-delay: 1.2s; }
+    @keyframes steamRise { 0%{stroke-dashoffset:120;opacity:0} 30%{opacity:1} 100%{stroke-dashoffset:0;opacity:0} }
+
+    /* Nutrition badge */
+    .h1-nutri-badge { position: absolute; bottom: -18px; left: 20px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 0.75rem 1rem; display: flex; align-items: center; gap: 0.75rem; box-shadow: 0 8px 24px rgba(0,0,0,0.10); animation: floatY 6s ease-in-out infinite reverse; }
+    .h1-nutri-icon { font-size: 1.5rem; }
+    .h1-nutri-badge strong { display: block; font-family: 'Poppins', sans-serif; font-size: 0.95rem; color: var(--primary); }
+    .h1-nutri-badge small { font-size: 0.75rem; color: var(--text-muted); }
+
+    /* Review card */
+    .h1-review-card { position: absolute; top: 30px; right: -20px; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 1rem 1.25rem; width: 220px; box-shadow: 0 10px 30px rgba(0,0,0,0.12); z-index: 3; }
+    .h1-float-a { animation: floatY 7s ease-in-out infinite 1s; }
+    .h1-stars { color: #FFB300; font-size: 1rem; margin-bottom: 0.35rem; letter-spacing: 1px; }
+    .h1-review-card p { font-size: 0.82rem; color: var(--text-muted); font-style: italic; margin-bottom: 0.75rem; }
+    .h1-reviewer { display: flex; align-items: center; gap: 0.5rem; }
+    .h1-reviewer img { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; }
+    .h1-reviewer span { font-size: 0.75rem; font-weight: 600; color: var(--text); }
+
+    /* Scooter strip */
+    .h1-scooter-track { position: relative; margin-top: 40px; height: 50px; overflow: hidden; }
+    .h1-road { position: absolute; bottom: 12px; left: 0; right: 0; height: 3px; background: repeating-linear-gradient(90deg, var(--border) 0, var(--border) 20px, transparent 20px, transparent 40px); }
+    .h1-scooter { position: absolute; bottom: 14px; font-size: 1.8rem; animation: driveScooter 6s linear infinite; transform: scaleX(-1); }
+    @keyframes driveScooter { 0%{left:-60px} 100%{left:110%} }
+    .h1-delivery-label { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); font-size: 0.75rem; color: var(--text-muted); background: var(--surface); padding: 0.2rem 0.75rem; border-radius: 20px; border: 1px solid var(--border); white-space: nowrap; }
+
+    /* Wave */
+    .h1-wave { position: absolute; bottom: -1px; left: 0; width: 100%; height: 90px; }
+
+    /* Animations */
+    @keyframes fadeSlideUp { from{opacity:0;transform:translateY(28px)} to{opacity:1;transform:translateY(0)} }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .h1-hero-inner { grid-template-columns: 1fr; text-align: center; }
+      .h1-visual-col { order: -1; }
+      .h1-cta-row { justify-content: center; }
+      .h1-trust { justify-content: center; }
+      .h1-sub { margin: 0 auto 2.5rem; }
+      .h1-review-card { display: none; }
+      .h1-nutri-badge { left: 50%; transform: translateX(-50%) !important; }
+    }
+    </style>
+
+    <script>
+    // Rotating headline
+    (function(){
+      const words = document.querySelectorAll('.h1-word');
+      let cur = 0;
+      setInterval(()=>{
+        words[cur].classList.remove('active');
+        cur = (cur+1)%words.length;
+        words[cur].classList.add('active');
+      }, 2000);
+
+      // Count-up
+      const countEls = document.querySelectorAll('.h1-trust-num');
+      const obs = new IntersectionObserver(entries=>{
+        entries.forEach(e=>{
+          if(!e.isIntersecting) return;
+          const el = e.target, target = +el.dataset.count;
+          let start = 0, dur = 1800;
+          const step = timestamp => {
+            if(!start) start = timestamp;
+            const p = Math.min((timestamp-start)/dur, 1);
+            el.textContent = Math.floor(p * target).toLocaleString();
+            if(p < 1) requestAnimationFrame(step);
+          };
+          requestAnimationFrame(step);
+          obs.unobserve(el);
+        });
+      },{threshold:0.5});
+      countEls.forEach(el => obs.observe(el));
+    })();
+    </script>
+
+
+    <!-- Section 2: Featured Monthly Box -->
+    <section class="featured-box">
+        <div class="container">
+            <div class="grid featured-grid reveal" style="align-items: center; gap: 4rem;">
+                <div>
+                    <span
+                        style="color: var(--primary); font-weight: 700; text-transform: uppercase; letter-spacing: 2px;">Today's Chef Special</span>
+                    <h2 style="font-size: 3rem; margin-top: 1rem;">Royal North Indian Thali</h2>
+                    <p style="font-size: 1.1rem; color: var(--text-muted); margin-bottom: 2rem;">A delicious, complete homestyle meal featuring paneer butter masala, seasonal dal fry, organic wheat chapatis, premium basmati rice, raita, and house salad. Prepared fresh by Chef Anjali.</p>
+                    <ul style="list-style: none; margin-bottom: 2rem;">
+                        <li style="margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;"><i
+                                data-lucide="check-circle" style="color: var(--accent);"></i> 100% Home-Cooked & Hygienic</li>
+                        <li style="margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;"><i
+                                data-lucide="check-circle" style="color: var(--accent);"></i> Fresh, Locally Sourced Ingredients</li>
+                        <li style="margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;"><i
+                                data-lucide="check-circle" style="color: var(--accent);"></i> Delivered Warm in Eco-friendly Tiffins</li>
+                    </ul>
+                    <button class="btn btn-secondary" onclick="location.href='plans.html'">Subscribe Now</button>
+                </div>
+                <div>
+                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&q=80&w=800" alt="Monthly Box"
+                        style="width: 100%; border-radius: 32px; box-shadow: var(--shadow);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: How It Works -->
+    <section style="background-color: var(--surface);">
+        <div class="container">
+            <div style="text-align: center; max-width: 700px; margin: 0 auto 4rem;">
+                <h2 style="font-size: 2.5rem;">Fresh Meals in 3 Easy Steps</h2>
+                <p style="color: var(--text-muted);">Enjoy healthy, delicious homestyle food without the cooking hassle.</p>
+            </div>
+            <div class="grid grid-3 reveal">
+                <div class="card" style="text-align: center;">
+                    <div
+                        style="background: var(--primary); width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; color: white;">
+                        <img src="https://img.icons8.com/fluency/96/restaurant.png" alt="Open box"
+                            style="width: 44px; height: 44px; object-fit: contain;">
+                    </div>
+                    <h3>1. Choose Your Plan</h3>
+                    <p style="color: var(--text-muted);">Select a weekly or monthly plan. Tell us your cuisine preferences (Veg, Non-Veg, Diet) and delivery slots.</p>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div
+                        style="background: var(--secondary); width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; color: white;">
+                        <img src="https://img.icons8.com/fluency/96/delivery.png" alt="Delivery truck"
+                            style="width: 44px; height: 44px; object-fit: contain;">
+                    </div>
+                    <h3>2. Daily Delivery</h3>
+                    <p style="color: var(--text-muted);">Our delivery partners bring your warm, fresh tiffin right to your doorstep or desk in your chosen time window.</p>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div
+                        style="background: var(--accent); width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; color: white;">
+                        <img src="https://img.icons8.com/fluency/96/healthy-food.png" alt="Dine"
+                            style="width: 44px; height: 44px; object-fit: contain;">
+                    </div>
+                    <h3>3. Dine & Enjoy</h3>
+                    <p style="color: var(--text-muted);">Unbox the clean, insulated packaging and dive into wholesome meals cooked with love, care, and hygiene.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Signature Meal Plans Preview -->
+    <section>
+        <div class="container">
+            <div class="section-header" style="margin-bottom: 3rem;">
+                <div>
+                    <h2>Our Signature Meal Plans</h2>
+                    <p style="color: var(--text-muted);">Explore our most popular subscription packages designed for different tastes.</p>
+                </div>
+                <a href="shop.html" class="btn btn-outline">View Daily Menu</a>
+            </div>
+            <div class="grid grid-3 reveal">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&q=80&w=800"
+                        class="card-img" alt="Meal 1">
+                    <h3>Classic Veg Thali</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 1.5rem;">A rich spread of soft wheat chapatis, seasonal dal tadka, jeera rice, paneer kadhai, salad, and house pickle.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-weight: 700; font-size: 1.25rem;">$89.99/mo</span>
+                        <button class="btn btn-primary" style="padding: 0.5rem 1rem;" onclick="location.href='plans.html'">Subscribe</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&q=80&w=800" class="card-img"
+                        alt="Meal 2">
+                    <h3>Deluxe Non-Veg Thali</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 1.5rem;">A protein-rich homestyle meal featuring chicken curry, dal makhani, chapatis, pulao rice, and curd.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-weight: 700; font-size: 1.25rem;">$109.99/mo</span>
+                        <button class="btn btn-primary" style="padding: 0.5rem 1rem;" onclick="location.href='plans.html'">Subscribe</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&q=80&w=800"
+                        class="card-img" alt="Meal 3">
+                    <h3>Weight Loss & Diet Plan</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Low-carb, high-protein recipes curated by dietitians. Brown rice, quinoa, grilled tofu, and sprouts salad.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-weight: 700; font-size: 1.25rem;">$119.99/mo</span>
+                        <button class="btn btn-primary" style="padding: 0.5rem 1rem;" onclick="location.href='plans.html'">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Testimonials -->
+    <section style="background-color: var(--surface);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2 style="font-size: 2.5rem;">What Our Happy Subscribers Say</h2>
+            </div>
+            <div class="grid grid-3 reveal">
+                <div class="card">
+                    <div style="display: flex; gap: 0.5rem; color: #fbbf24; margin-bottom: 1rem;">
+                        <i data-lucide="star" fill="currentColor"></i>
+                        <i data-lucide="star" fill="currentColor"></i>
+                        <i data-lucide="star" fill="currentColor"></i>
+                        <i data-lucide="star" fill="currentColor"></i>
+                        <i data-lucide="star" fill="currentColor"></i>
+                    </div>
+                    <p style="font-style: italic; margin-bottom: 1.5rem;">"The meals are incredibly homestyle, not too oily or spicy. It feels like it was cooked in my own kitchen. Saving me hours of meal prep every single day!"</p>
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                        <div style="width: 50px; height: 50px; border-radius: 50%; background: #ddd; overflow: hidden;">
+                            <img src="https://i.pravatar.cc/150?u=1" alt="User"
+                                style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div>
+                            <p style="font-weight: 700; margin: 0;">Priya Sharma</p>
+                            <p style="font-size: 0.8rem; color: var(--text-muted); margin: 0;">Software Engineer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div style="display: flex; gap: 0.5rem; color: #fbbf24; margin-bottom: 1rem;">
+                        <i data-lucide="star" fill="currentColor"></i>
+                        <i data-lucide="star" fill="currentColor"></i>
+                        <i data-lucide="star" fill="currentColor"></i>
+                        <i data-lucide="star" fill="currentColor"></i>
+                        <i data-lucide="star" fill="currentColor"></i>
+                    </div>
+                    <p style="font-style: italic; margin-bottom: 1.5rem;">"Being away from home, I missed home-cooked food. TiffinBox has been a lifesaver. The delivery is always on time and the menu changes daily."</p>
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                        <div style="width: 50px; height: 50px; border-radius: 50%; background: #ddd; overflow: hidden;">
+                            <img src="https://i.pravatar.cc/150?u=2" alt="User"
+                                style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div>
+                            <p style="font-weight: 700; margin: 0;">Aarav Mehta</p>
+                            <p style="font-size: 0.8rem; color: var(--text-muted); margin: 0;">College Student</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div style="display: flex; gap: 0.5rem; color: #fbbf24; margin-bottom: 1rem;">
+                        <i data-lucide="star" fill="currentColor"></i>
+                        <i data-lucide="star" fill="currentColor"></i>
+                        <i data-lucide="star" fill="currentColor"></i>
+                        <i data-lucide="star" fill="currentColor"></i>
+                        <i data-lucide="star" fill="currentColor"></i>
+                    </div>
+                    <p style="font-style: italic; margin-bottom: 1.5rem;">"The diet plan helped me manage my calorie intake while busy with office work. Highly recommend their high-protein options!"</p>
+                    <div style="display: flex; align-items: center; gap: 1rem;">
+                        <div style="width: 50px; height: 50px; border-radius: 50%; background: #ddd; overflow: hidden;">
+                            <img src="https://i.pravatar.cc/150?u=3" alt="User"
+                                style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div>
+                            <p style="font-weight: 700; margin: 0;">Rohan Das</p>
+                            <p style="font-size: 0.8rem; color: var(--text-muted); margin: 0;">Fitness Enthusiast</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Subscription Plans -->
+    <section>
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2 style="font-size: 2.5rem;">Choose Your Meal Plan</h2>
+                <p style="color: var(--text-muted);">Flexible plans to match your eating schedule. Pause, resume, or cancel anytime.</p>
+            </div>
+            <div class="grid grid-3 reveal">
+                <div class="card">
+                    <h3>Weekly Trial Plan</h3>
+                    <p style="font-size: 2rem; font-weight: 800; margin: 1rem 0;">$29<span
+                            style="font-size: 1rem; color: var(--text-muted); font-weight: 400;">/week</span></p>
+                    <ul style="list-style: none; margin-bottom: 2rem; flex-grow: 1;">
+                        <li style="margin-bottom: 0.5rem;"><i data-lucide="check" style="color: var(--accent);"></i> 6 Lunches or Dinners</li>
+                        <li style="margin-bottom: 0.5rem;"><i data-lucide="check" style="color: var(--accent);"></i> Standard Delivery Vitals</li>
+                        <li style="margin-bottom: 0.5rem;"><i data-lucide="check" style="color: var(--accent);"></i> Eco-friendly Packaging</li>
+                        <li style="margin-bottom: 0.5rem; opacity: 0.5;"><i data-lucide="x"
+                                style="color: var(--text-muted);"></i> Sweet Treats & Desserts</li>
+                    </ul>
+                    <button class="btn btn-outline" style="width: 100%;" onclick="location.href='plans.html'">Select Plan</button>
+                </div>
+                <div class="card" style="border: 2px solid var(--primary); transform: scale(1.05); z-index: 1;">
+                    <div
+                        style="position: absolute; top: -15px; left: 50%; transform: translateX(-50%); background: var(--primary); color: white; padding: 0.25rem 1rem; border-radius: 20px; font-size: 0.8rem; font-weight: 700;">
+                        MOST POPULAR</div>
+                    <h3>Monthly Standard</h3>
+                    <p style="font-size: 2rem; font-weight: 800; margin: 1rem 0;">$99<span
+                            style="font-size: 1rem; color: var(--text-muted); font-weight: 400;">/mo</span></p>
+                    <ul style="list-style: none; margin-bottom: 2rem; flex-grow: 1;">
+                        <li style="margin-bottom: 0.5rem;"><i data-lucide="check" style="color: var(--accent);"></i> 24 Lunches or Dinners</li>
+                        <li style="margin-bottom: 0.5rem;"><i data-lucide="check" style="color: var(--accent);"></i> Free Delivery & Preferred Slots</li>
+                        <li style="margin-bottom: 0.5rem;"><i data-lucide="check" style="color: var(--accent);"></i> Cuisine Customization</li>
+                        <li style="margin-bottom: 0.5rem;"><i data-lucide="check" style="color: var(--accent);"></i> Pause/Resume Scheduling</li>
+                    </ul>
+                    <button class="btn btn-primary" style="width: 100%;" onclick="location.href='plans.html'">Select Plan</button>
+                </div>
+                <div class="card">
+                    <h3>Monthly Premium</h3>
+                    <p style="font-size: 2rem; font-weight: 800; margin: 1rem 0;">$179<span
+                            style="font-size: 1rem; color: var(--text-muted); font-weight: 400;">/mo</span></p>
+                    <ul style="list-style: none; margin-bottom: 2rem; flex-grow: 1;">
+                        <li style="margin-bottom: 0.5rem;"><i data-lucide="check" style="color: var(--accent);"></i> 48 Meals (Lunch & Dinner)</li>
+                        <li style="margin-bottom: 0.5rem;"><i data-lucide="check" style="color: var(--accent);"></i> Priority Delivery Slots</li>
+                        <li style="margin-bottom: 0.5rem;"><i data-lucide="check" style="color: var(--accent);"></i> Weekend Treats & Desserts</li>
+                        <li style="margin-bottom: 0.5rem;"><i data-lucide="check" style="color: var(--accent);"></i> Dietitian Consultations</li>
+                    </ul>
+                    <button class="btn btn-outline" style="width: 100%;" onclick="location.href='plans.html'">Select Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <!-- Footer CTA -->
+            <div class="footer-cta reveal">
+                <div>
+                    <h2>Ready to Eat Healthier?</h2>
+                    <p>Subscribe today and get fresh, home-cooked meals starting tomorrow!</p>
+                </div>
+                <a href="plans.html" class="btn"
+                    style="background: white; color: var(--primary); padding: 1rem 2rem; font-size: 1.1rem;">Order Your Tiffin</a>
+            </div>
+
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="logo" style="margin-bottom: 1.5rem;">
+                        <i data-lucide="cooking-pot"></i>
+                        TiffinBox
+                    </a>
+                    <p style="color: var(--text-muted);">Healthy, fresh, and hygienic home-cooked meal delivery service. Bringing the comfort of home food straight to your table.</p>
+                    <div style="display: flex; gap: 0.75rem; margin-top: 1.5rem;">
+                        <a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="social-btn" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul style="list-style: none;">
+                        <li><a href="index.html">Home 1</a></li>
+                        <li><a href="home2.html">Home 2</a></li>
+                        <li><a href="shop.html">Daily Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Support</h4>
+                    <ul style="list-style: none;">
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Delivery Coverage</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Newsletter</h4>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem;">Get weekly menus, healthy recipes, and special discounts!</p>
+                    <form style="display: flex; gap: 0.5rem;">
+                        <input type="email" class="form-control" placeholder="Email address">
+                        <button class="btn btn-primary" style="padding: 0.75rem;"><i data-lucide="send"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 TiffinBox Inc. All rights reserved. Homemade with love.</p>
+                <a href="#" class="back-to-top" title="Back to Top">
+                    <i data-lucide="arrow-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Overlay -->
+    <div class="modal-overlay">
+        <div id="subscribe-modal" class="modal">
+            <i data-lucide="x" class="close-modal" onclick="closeModal()"></i>
+            <h2 style="text-align: center;">Get 10% Off!</h2>
+            <p style="text-align: center; color: var(--text-muted); margin-bottom: 2rem;">Subscribe to our newsletter and get a discount on your first weekly subscription.</p>
+            <form>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" class="form-control" placeholder="Enter your email">
+                </div>
+                <button class="btn btn-primary" style="width: 100%;" type="button" onclick="closeModal()">Claim Offer</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,390 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TiffinBox | Wholesome Homestyle Tiffins</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i data-lucide="cooking-pot"></i>
+                TiffinBox
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">Home 1</a>
+                <a href="home2.html" class="active">Home 2</a>
+                <a href="shop.html">Daily Menu</a>
+                <a href="plans.html">Meal Plans</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="dashboard.html">Dashboard</a>
+            </nav>
+            <div class="header-actions">
+                <button id="rtl-toggle" class="btn btn-outline"
+                    style="padding: 0.5rem 1rem; font-size: 0.8rem;">RTL</button>
+                <button id="theme-toggle" class="toggle-btn"><i data-lucide="moon"></i></button>
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <button id="mobile-menu-btn" class="toggle-btn mobile-only" title="Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu">
+        <nav class="mobile-nav-links">
+            <a href="index.html">Home 1</a>
+            <a href="home2.html" class="active">Home 2</a>
+            <a href="shop.html">Daily Menu</a>
+            <a href="plans.html">Meal Plans</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="dashboard.html">Dashboard</a>
+
+            <a href="login.html">Login</a>
+        </nav>
+    </div>
+
+    <!-- Section 1: Hero Section (Different Style) -->
+    <!-- HERO: Home 2 – Cinematic Storytelling Layout -->
+    <section class="h2-hero" id="home2-hero">
+      <div class="h2-blob h2-blob-a" aria-hidden="true"></div>
+      <div class="h2-blob h2-blob-b" aria-hidden="true"></div>
+
+      <div class="container h2-inner">
+        <!-- Left: Big type -->
+        <div class="h2-text">
+          <p class="h2-eyebrow">A story of love, spices & care</p>
+          <h1 class="h2-heading">
+            Elevate Your<br>
+            <span class="h2-highlight">Daily Meals.</span>
+          </h1>
+          <p class="h2-desc">The only subscription that turns every workday into a comforting homestyle culinary experience. Fresh ingredients, cooked with love, delivered warm.</p>
+
+          <div class="h2-feature-pills">
+            <span class="h2-pill">🌿 No Preservatives</span>
+            <span class="h2-pill">🔥 Cooked Fresh Daily</span>
+            <span class="h2-pill">♻️ Eco Packaging</span>
+          </div>
+
+          <div class="h2-cta-wrap">
+            <a href="plans.html" class="btn btn-secondary btn-lg h2-cta">Choose Your Tiffin</a>
+            <a href="about.html" class="h2-link">Our Story →</a>
+          </div>
+        </div>
+
+        <!-- Right: Chef image with reveal effect -->
+        <div class="h2-img-block">
+          <div class="h2-img-overlay"></div>
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&q=80&w=800"
+            alt="Chef cooking fresh tiffin" class="h2-chef-img" loading="eager">
+          <!-- Floating dish card -->
+          <div class="h2-dish-card">
+            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&q=80&w=120" alt="Thali dish">
+            <div>
+              <strong>Today's Special</strong>
+              <small>Paneer Thali · 485 kcal</small>
+            </div>
+            <span class="h2-live-dot"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Organic wave -->
+      <svg class="h2-wave" viewBox="0 0 1440 100" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M0,60 C400,100 900,20 1440,70 L1440,100 L0,100 Z" fill="var(--background)"/>
+      </svg>
+    </section>
+
+    <style>
+    /* ===== HOME 2 HERO ===== */
+    .h2-hero {
+      min-height: 100vh; padding: 100px 0 0; position: relative; overflow: hidden;
+      background: linear-gradient(150deg, #1B4332 0%, #2E7D32 35%, #1a3a00 70%, #332200 100%);
+    }
+    .h2-blob { position: absolute; border-radius: 50%; filter: blur(90px); opacity: 0.25; animation: blobMorph 10s ease-in-out infinite alternate; }
+    .h2-blob-a { width: 600px; height: 600px; background: #FFB300; top: -150px; right: -100px; }
+    .h2-blob-b { width: 350px; height: 350px; background: #FF7043; bottom: 80px; left: -50px; animation-delay: -5s; }
+
+    .h2-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; position: relative; z-index: 2; padding-bottom: 100px; }
+
+    .h2-eyebrow { font-family: 'Inter', sans-serif; font-size: 0.85rem; letter-spacing: 0.15em; text-transform: uppercase; color: #FFB300; margin-bottom: 1rem; animation: fadeSlideUp 0.6s ease both; }
+    .h2-heading { font-family: 'Poppins', sans-serif; font-size: clamp(2.8rem, 5vw, 4.5rem); font-weight: 800; color: white; line-height: 1.1; margin-bottom: 1.5rem; animation: fadeSlideUp 0.7s ease 0.1s both; }
+    .h2-highlight { color: #FFB300; font-style: italic; }
+    .h2-desc { font-family: 'Inter', sans-serif; font-size: 1.1rem; color: rgba(255,255,255,0.78); line-height: 1.8; margin-bottom: 2rem; animation: fadeSlideUp 0.7s ease 0.2s both; }
+
+    .h2-feature-pills { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 2.5rem; animation: fadeSlideUp 0.7s ease 0.3s both; }
+    .h2-pill { background: rgba(255,255,255,0.1); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,0.2); color: white; padding: 0.4rem 1rem; border-radius: 50px; font-size: 0.82rem; font-weight: 500; }
+
+    .h2-cta-wrap { display: flex; align-items: center; gap: 2rem; animation: fadeSlideUp 0.7s ease 0.4s both; }
+    .h2-cta { background: #FFB300; color: #1B4332; border: none; font-weight: 700; }
+    .h2-cta:hover { background: #F9A800; transform: translateY(-3px); box-shadow: 0 12px 30px rgba(255,179,0,0.4); }
+    .h2-link { color: rgba(255,255,255,0.75); font-size: 0.95rem; font-weight: 600; border-bottom: 1px solid rgba(255,255,255,0.3); padding-bottom: 2px; }
+    .h2-link:hover { color: #FFB300; border-color: #FFB300; }
+
+    .h2-img-block { position: relative; animation: fadeSlideUp 0.9s ease 0.2s both; }
+    .h2-chef-img { width: 100%; border-radius: 28px; object-fit: cover; max-height: 500px; display: block; box-shadow: 0 40px 80px rgba(0,0,0,0.4); }
+    .h2-img-overlay { position: absolute; inset: 0; border-radius: 28px; background: linear-gradient(to top, rgba(27,67,50,0.5) 0%, transparent 60%); z-index: 1; }
+
+    .h2-dish-card { position: absolute; bottom: 28px; left: -30px; z-index: 3; background: rgba(255,255,255,0.95); border-radius: 16px; padding: 0.85rem 1rem; display: flex; align-items: center; gap: 0.75rem; box-shadow: 0 12px 36px rgba(0,0,0,0.18); animation: floatY 6s ease-in-out infinite; }
+    .h2-dish-card img { width: 44px; height: 44px; border-radius: 10px; object-fit: cover; }
+    .h2-dish-card strong { display: block; font-size: 0.85rem; font-family: 'Poppins', sans-serif; color: #1B4332; }
+    .h2-dish-card small { font-size: 0.75rem; color: #4F4F4F; }
+    .h2-live-dot { width: 10px; height: 10px; background: #2E7D32; border-radius: 50%; box-shadow: 0 0 0 3px rgba(46,125,50,0.25); animation: pulse 1.5s ease infinite; flex-shrink: 0; }
+    @keyframes pulse { 0%,100%{box-shadow:0 0 0 3px rgba(46,125,50,0.25)} 50%{box-shadow:0 0 0 8px rgba(46,125,50,0.10)} }
+
+    .h2-wave { position: absolute; bottom: -1px; left: 0; width: 100%; height: 100px; }
+
+    @media (max-width: 900px) {
+      .h2-inner { grid-template-columns: 1fr; text-align: center; }
+      .h2-feature-pills { justify-content: center; }
+      .h2-cta-wrap { justify-content: center; }
+      .h2-dish-card { left: 50%; transform: translateX(-50%); }
+    }
+    </style>
+
+
+    <!-- Section 2: Why Choose Us -->
+    <section>
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2 style="font-size: 2.5rem;">Why Foodies Love Us</h2>
+            </div>
+            <div class="grid grid-3 reveal">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80" alt="Home chef cooking"
+                        style="width: 100%; height: 170px; margin-bottom: 1.5rem; object-fit: cover; border-radius: 14px;">
+                    <h3>Home Chef Curated</h3>
+                    <p style="color: var(--text-muted);">Our meals are prepared by certified local home chefs using traditional, authentic recipes. No preservatives or MSG.</p>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80" alt="Diet and choice selection"
+                        style="width: 100%; height: 170px; margin-bottom: 1.5rem; object-fit: cover; border-radius: 14px;">
+                    <h3>Flexible & Risk-Free</h3>
+                    <p style="color: var(--text-muted);">Need to skip a day, change your delivery address, or swap menu choices? Manage it all directly from your dashboard.</p>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1552590635-27c2c21287f5?auto=format&fit=crop&w=800&q=80" alt="Insulated meal delivery box"
+                        style="width: 100%; height: 170px; margin-bottom: 1.5rem; object-fit: cover; border-radius: 14px;">
+                    <h3>Punctual & Warm</h3>
+                    <p style="color: var(--text-muted);">Insulated eco-friendly packaging keeps your lunch piping hot. Our prompt delivery partners guarantee food on time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Unboxing Experience (Visual Section) -->
+    <section style="background-color: var(--surface); padding: 100px 0;">
+        <div class="container">
+            <div class="grid grid-2 reveal" style="align-items: center;">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&q=80&w=800"
+                        alt="Warm Delicious Thali" style="width: 100%; border-radius: 40px; box-shadow: var(--shadow);">
+                </div>
+                <div>
+                    <h2 style="font-size: 3rem; margin-bottom: 1.5rem;">The Comfort of <span
+                            style="color: var(--primary);">Home Food</span></h2>
+                    <p style="font-size: 1.1rem; color: var(--text-muted); margin-bottom: 2rem;">There's nothing quite like the feeling of opening a fresh, hot tiffin at work, smelling the homestyle dal and rotis, and taking that first satisfying bite.</p>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                        <div>
+                            <h4 style="color: var(--primary); font-size: 2rem;">15k+</h4>
+                            <p style="color: var(--text-muted);">Monthly Deliveries</p>
+                        </div>
+                        <div>
+                            <h4 style="color: var(--secondary); font-size: 2rem;">99%</h4>
+                            <p style="color: var(--text-muted);">Satisfaction Rate</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Cuisine Categories -->
+    <section>
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 4rem;">
+                <h2 style="font-size: 2.5rem;">Wholesome Cuisine Varieties</h2>
+                <p style="color: var(--text-muted);">We cater to all tastes and dietary requirements.</p>
+            </div>
+            <div class="grid grid-3 reveal">
+                <div class="card" style="padding: 0; overflow: hidden;">
+                    <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&q=80&w=800"
+                        style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 2rem;">
+                        <h3>North Indian Delights</h3>
+                        <p style="color: var(--text-muted);">Rich curries, soft chapatis, dal tadka, and flavorful biryanis cooked to perfection.</p>
+                    </div>
+                </div>
+                <div class="card" style="padding: 0; overflow: hidden;">
+                    <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&q=80&w=800"
+                        style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 2rem;">
+                        <h3>South Indian Classics</h3>
+                        <p style="color: var(--text-muted);">Light and comforting idlis, dosas, sambar, lemon rice, and traditional avial.</p>
+                    </div>
+                </div>
+                <div class="card" style="padding: 0; overflow: hidden;">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&q=80&w=800"
+                        style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 2rem;">
+                        <h3>Diet & Low-Calorie Bowls</h3>
+                        <p style="color: var(--text-muted);">High-protein, low-carb recipes filled with quinoa, grilled tofu, and fresh greens.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Kitchen Highlights -->
+    <section style="background-color: var(--surface);">
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 3rem;">
+                <div>
+                    <h2 style="font-size: 2.5rem;">Kitchen Buzz</h2>
+                    <p style="color: var(--text-muted);">Learn about our hygiene standards and menus.</p>
+                </div>
+            </div>
+            <div class="grid grid-2-sidebar reveal">
+                <div class="card">
+                    <div style="border-bottom: 1px solid var(--border); padding-bottom: 1.5rem; margin-bottom: 1.5rem;">
+                        <span
+                            style="background: var(--accent); color: white; padding: 0.2rem 0.8rem; border-radius: 20px; font-size: 0.8rem; font-weight: 700;">HYGIENE</span>
+                        <h3 style="margin-top: 1rem;">How we audit our partner home kitchens for hygiene</h3>
+                        <p style="color: var(--text-muted);">Shared by <strong>QualityTeam</strong> &bull; 89 comments</p>
+                    </div>
+                    <div style="border-bottom: 1px solid var(--border); padding-bottom: 1.5rem; margin-bottom: 1.5rem;">
+                        <span
+                            style="background: var(--primary); color: white; padding: 0.2rem 0.8rem; border-radius: 20px; font-size: 0.8rem; font-weight: 700;">CHEF SPECIAL</span>
+                        <h3 style="margin-top: 1rem;">Our secret spice blends revealed (Chef's Special)</h3>
+                        <p style="color: var(--text-muted);">Shared by <strong>ChefMeera</strong> &bull; 45 comments</p>
+                    </div>
+                    <div>
+                        <span
+                            style="background: var(--secondary); color: white; padding: 0.2rem 0.8rem; border-radius: 20px; font-size: 0.8rem; font-weight: 700;">ECO FRIENDLY</span>
+                        <h3 style="margin-top: 1rem;">Eco-friendly reusable steel tiffins program</h3>
+                        <p style="color: var(--text-muted);">Shared by <strong>GreenTeam</strong> &bull; 112 comments</p>
+                    </div>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 2rem;">
+                    <div class="card" style="background: var(--primary); color: white;">
+                        <h4>Cooking Masterclass</h4>
+                        <p>Join Chef Meera Kapoor this Saturday as she teaches homestyle paneer recipes!</p>
+                        <button class="btn" style="background: white; color: var(--primary); margin-top: 1rem;">Sign Up</button>
+                    </div>
+                    <div class="card">
+                        <h4>Our Featured Chefs</h4>
+                        <div style="display: flex; flex-direction: column; gap: 1rem; margin-top: 1rem;">
+                            <div style="display: flex; align-items: center; gap: 1rem;">
+                                <img src="https://i.pravatar.cc/150?u=4"
+                                    style="width: 40px; height: 40px; border-radius: 50%;">
+                                <span>Chef Meera Kapoor</span>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 1rem;">
+                                <img src="https://i.pravatar.cc/150?u=5"
+                                    style="width: 40px; height: 40px; border-radius: 50%;">
+                                <span>Chef Anjali Sen</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: CTA Banner -->
+    <section>
+        <div class="container">
+            <div class="reveal responsive-cta"
+                style="background: linear-gradient(135deg, var(--primary), var(--secondary)); border-radius: 40px; text-align: center; color: white;">
+                <h2 style="font-size: 3.5rem; margin-bottom: 1.5rem;">Ready to Subscribe?</h2>
+                <p style="font-size: 1.25rem; margin-bottom: 3rem; opacity: 0.9;">Join 50,000+ happy subscribers who enjoy wholesome homestyle food. Order today and get your first delivery tomorrow!</p>
+                <div style="display: flex; gap: 1rem; justify-content: center;">
+                    <a href="plans.html" class="btn"
+                        style="background: white; color: var(--primary); padding: 1rem 3rem; font-size: 1.2rem;">Choose Your Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="logo" style="margin-bottom: 1.5rem;">
+                        <i data-lucide="cooking-pot"></i>
+                        TiffinBox
+                    </a>
+                    <p style="color: var(--text-muted);">Healthy, fresh, and hygienic home-cooked meal delivery service. Bringing the comfort of home food straight to your table.</p>
+                    <div style="display: flex; gap: 0.75rem; margin-top: 1.5rem;">
+                        <a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="social-btn" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul style="list-style: none;">
+                        <li><a href="index.html">Home 1</a></li>
+                        <li><a href="home2.html">Home 2</a></li>
+                        <li><a href="shop.html">Daily Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Support</h4>
+                    <ul style="list-style: none;">
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Delivery Coverage</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Newsletter</h4>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem;">Get weekly menus, healthy recipes, and special discounts!</p>
+                    <form style="display: flex; gap: 0.5rem;">
+                        <input type="email" class="form-control" placeholder="Email address">
+                        <button class="btn btn-primary" style="padding: 0.75rem;"><i data-lucide="send"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 TiffinBox Inc. All rights reserved. Homemade with love.</p>
+                <a href="#" class="back-to-top" title="Back to Top">
+                    <i data-lucide="arrow-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Overlay -->
+    <div class="modal-overlay">
+        <div id="offer-modal" class="modal">
+            <i data-lucide="x" class="close-modal" onclick="closeModal()"></i>
+            <h2 style="text-align: center;">Wait! Special Offer</h2>
+            <p style="text-align: center; color: var(--text-muted); margin-bottom: 2rem;">Get a free sweet treat (Gulab Jamun or Kheer) with your first week's subscription if you sign up in the next 10 minutes!</p>
+            <div
+                style="text-align: center; font-size: 2rem; font-weight: 800; color: var(--secondary); margin-bottom: 2rem;">
+                09:59</div>
+            <button class="btn btn-secondary" style="width: 100%;" onclick="closeModal()">Claim Now</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
