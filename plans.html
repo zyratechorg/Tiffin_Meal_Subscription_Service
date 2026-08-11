@@ -52,7 +52,7 @@
             <a href="contact.html">Contact</a>
             <a href="dashboard.html">Dashboard</a>
 
-            <a href="login.html">Login</a>
+            <a href="login.html" class="mobile-login-btn">Login</a>
         </nav>
     </div>
 
@@ -138,7 +138,7 @@
 
     .pl-featured-card { border-color: #FFB300; background: rgba(255,179,0,0.1); }
     .pl-featured-card .pl-mini-price { color: #FFB300; }
-    .pl-pop-badge { position: absolute; top: -12px; right: 16px; background: #FFB300; color: #1B4332; font-size: 0.72rem; font-weight: 700; padding: 0.2rem 0.75rem; border-radius: 20px; animation: badgePulse 2s ease-in-out infinite; }
+    .pl-pop-badge { position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: #FFB300; color: #1B4332; font-size: 0.72rem; font-weight: 700; padding: 0.2rem 0.75rem; border-radius: 20px; animation: badgePulse 2s ease-in-out infinite; }
     @keyframes badgePulse { 0%,100%{box-shadow:0 0 0 0 rgba(255,179,0,0.4)} 50%{box-shadow:0 0 0 8px rgba(255,179,0,0)} }
     .pl-glow-ring { position: absolute; inset: -2px; border-radius: 20px; border: 2px solid #FFB300; animation: glowPulse 2s ease-in-out infinite; pointer-events: none; }
     @keyframes glowPulse { 0%,100%{opacity:1} 50%{opacity:0.4} }
@@ -209,7 +209,7 @@
                 </div>
                 <!-- Plan 2 -->
                 <div class="card"
-                    style="border: 2px solid var(--primary); transform: scale(1.05); background: var(--surface); box-shadow: 0 20px 40px rgba(234, 88, 12, 0.2);">
+                    style="border: 2px solid var(--primary); transform: scale(1.05); background: var(--surface); box-shadow: 0 20px 40px rgba(234, 88, 12, 0.2); overflow: visible !important;">
                     <div
                         style="position: absolute; top: -15px; left: 50%; transform: translateX(-50%); background: var(--primary); color: white; padding: 0.4rem 1.5rem; border-radius: 20px; font-weight: 700; font-size: 0.8rem;">
                         MOST POPULAR</div>
@@ -258,7 +258,7 @@
                 <h2 style="font-size: 2.5rem;">Common Questions</h2>
             </div>
             <div style="max-width: 800px; margin: 0 auto;" class="reveal">
-                <details class="faq-item" open>
+                <details class="faq-item">
                     <summary>Can I pause my subscription?</summary>
                     <div class="faq-content">
                         Yes! Life happens. You can pause your deliveries for a single day, week, or custom range via your dashboard settings before 10 PM on the preceding day.
@@ -296,14 +296,16 @@
         </div>
     </section>
 
-    <!-- Section 4: Visual/Interactive (Plan Comparison Table) -->
     <section>
         <div class="container">
+            <div style="text-align: center; margin-bottom: 3.5rem;" class="reveal">
+                <h2 style="font-size: 2.5rem;">Compare Plans</h2>
+            </div>
             <div class="reveal" style="overflow-x: auto;">
                 <table style="width: 100%; border-collapse: collapse; min-width: 800px;">
                     <thead>
                         <tr style="border-bottom: 2px solid var(--border);">
-                            <th style="padding: 1.5rem; text-align: left;">Features</th>
+                            <th style="padding: 1.5rem; text-align: start;">Features</th>
                             <th style="padding: 1.5rem; text-align: center;">Weekly Trial</th>
                             <th style="padding: 1.5rem; text-align: center;">Monthly Standard</th>
                             <th style="padding: 1.5rem; text-align: center;">Monthly Premium</th>
@@ -354,7 +356,7 @@
                     <p style="font-size: 1.1rem; opacity: 0.9;">Try our "One-Time Tiffin Box" option for just $12. No subscription required, just one hot meal to test the flavors.</p>
                 </div>
                 <div style="flex: 1; text-align: right;">
-                    <button class="btn" style="background: white; color: var(--secondary); padding: 1rem 2rem;">Order One-Time Box</button>
+                    <button class="btn">Order One-Time Box</button>
                 </div>
             </div>
         </div>

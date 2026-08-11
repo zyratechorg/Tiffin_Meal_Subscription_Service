@@ -52,7 +52,7 @@
             <a href="contact.html">Contact</a>
             <a href="dashboard.html">Dashboard</a>
 
-            <a href="login.html">Login</a>
+            <a href="login.html" class="mobile-login-btn">Login</a>
         </nav>
     </div>
 
@@ -149,8 +149,20 @@
     @media (max-width: 900px) {
       .h2-inner { grid-template-columns: 1fr; text-align: center; }
       .h2-feature-pills { justify-content: center; }
-      .h2-cta-wrap { justify-content: center; }
-      .h2-dish-card { left: 50%; transform: translateX(-50%); }
+      .h2-cta-wrap { justify-content: center; flex-direction: column; align-items: center; gap: 1rem; }
+      .h2-cta { width: 100%; max-width: 280px; justify-content: center; }
+      .h2-dish-card {
+        position: relative !important;
+        bottom: auto !important;
+        left: auto !important;
+        transform: none !important;
+        margin: 1rem auto 0;
+        width: fit-content;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .h2-why-grid { grid-template-columns: 1fr !important; }
     }
     </style>
 
@@ -161,21 +173,21 @@
             <div style="text-align: center; margin-bottom: 4rem;">
                 <h2 style="font-size: 2.5rem;">Why Foodies Love Us</h2>
             </div>
-            <div class="grid grid-3 reveal">
+            <div class="reveal" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; align-items: stretch;">
                 <div class="card">
-                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80" alt="Home chef cooking"
+                    <img src="https://t4.ftcdn.net/jpg/10/56/85/25/360_F_1056852518_Kn3E53ifJYjePl07ZrWXGeDgMxaOgHvt.jpg" alt="Home chef cooking"
                         style="width: 100%; height: 170px; margin-bottom: 1.5rem; object-fit: cover; border-radius: 14px;">
                     <h3>Home Chef Curated</h3>
                     <p style="color: var(--text-muted);">Our meals are prepared by certified local home chefs using traditional, authentic recipes. No preservatives or MSG.</p>
                 </div>
                 <div class="card">
-                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80" alt="Diet and choice selection"
+                    <img src="https://5.imimg.com/data5/JF/QC/MY-40639660/tiffin-service-in-pune-for-students-and-working-professional.jpg" alt="Diet and choice selection"
                         style="width: 100%; height: 170px; margin-bottom: 1.5rem; object-fit: cover; border-radius: 14px;">
                     <h3>Flexible & Risk-Free</h3>
                     <p style="color: var(--text-muted);">Need to skip a day, change your delivery address, or swap menu choices? Manage it all directly from your dashboard.</p>
                 </div>
                 <div class="card">
-                    <img src="https://images.unsplash.com/photo-1552590635-27c2c21287f5?auto=format&fit=crop&w=800&q=80" alt="Insulated meal delivery box"
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQOGe4cptO62-8nwNhV3mz7bdH5v7rA4C5cwumLSvgLg&s=10" alt="Insulated meal delivery box"
                         style="width: 100%; height: 170px; margin-bottom: 1.5rem; object-fit: cover; border-radius: 14px;">
                     <h3>Punctual & Warm</h3>
                     <p style="color: var(--text-muted);">Insulated eco-friendly packaging keeps your lunch piping hot. Our prompt delivery partners guarantee food on time.</p>
@@ -189,14 +201,14 @@
         <div class="container">
             <div class="grid grid-2 reveal" style="align-items: center;">
                 <div style="position: relative;">
-                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&q=80&w=800"
+                    <img src="https://evermeals.in/wp-content/uploads/2026/02/Untitled-design-5.png"
                         alt="Warm Delicious Thali" style="width: 100%; border-radius: 40px; box-shadow: var(--shadow);">
                 </div>
                 <div>
                     <h2 style="font-size: 3rem; margin-bottom: 1.5rem;">The Comfort of <span
                             style="color: var(--primary);">Home Food</span></h2>
                     <p style="font-size: 1.1rem; color: var(--text-muted); margin-bottom: 2rem;">There's nothing quite like the feeling of opening a fresh, hot tiffin at work, smelling the homestyle dal and rotis, and taking that first satisfying bite.</p>
-                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                    <div style="display: flex; gap: 3rem; flex-wrap: wrap;">
                         <div>
                             <h4 style="color: var(--primary); font-size: 2rem;">15k+</h4>
                             <p style="color: var(--text-muted);">Monthly Deliveries</p>
@@ -308,11 +320,10 @@
         <div class="container">
             <div class="reveal responsive-cta"
                 style="background: linear-gradient(135deg, var(--primary), var(--secondary)); border-radius: 40px; text-align: center; color: white;">
-                <h2 style="font-size: 3.5rem; margin-bottom: 1.5rem;">Ready to Subscribe?</h2>
+                <h2 style="font-size: clamp(1.8rem, 6vw, 3.5rem); margin-bottom: 1.5rem;">Ready to Subscribe?</h2>
                 <p style="font-size: 1.25rem; margin-bottom: 3rem; opacity: 0.9;">Join 50,000+ happy subscribers who enjoy wholesome homestyle food. Order today and get your first delivery tomorrow!</p>
                 <div style="display: flex; gap: 1rem; justify-content: center;">
-                    <a href="plans.html" class="btn"
-                        style="background: white; color: var(--primary); padding: 1rem 3rem; font-size: 1.2rem;">Choose Your Plan</a>
+                    <a href="plans.html" class="btn">Choose Your Plan</a>
                 </div>
             </div>
         </div>

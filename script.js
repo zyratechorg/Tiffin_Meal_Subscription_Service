@@ -108,6 +108,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const tabContents = document.querySelectorAll('.tab-content');
 
     window.switchTab = function(tabId) {
+        // Scroll to top of the page
+        window.scrollTo(0, 0);
+
         // Hide all tabs
         tabContents.forEach(content => {
             content.style.display = 'none';

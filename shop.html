@@ -52,7 +52,7 @@
             <a href="contact.html">Contact</a>
             <a href="dashboard.html">Dashboard</a>
 
-            <a href="login.html">Login</a>
+            <a href="login.html" class="mobile-login-btn">Login</a>
         </nav>
     </div>
 
@@ -71,7 +71,7 @@
           <div class="sm-search">
             <span>🔍</span>
             <input type="text" placeholder="Search meals, e.g. Paneer, Biryani…" aria-label="Search meals">
-            <button class="btn btn-primary" style="border-radius:10px;padding:0.5rem 1.25rem;">Search</button>
+            <button class="btn btn-primary" style="border-radius:8px;padding:0.3rem 0.85rem;font-size:0.82rem;white-space:nowrap;flex-shrink:0;">Search</button>
           </div>
           <!-- Category pills -->
           <div class="sm-cats">
@@ -113,7 +113,7 @@
 
     <style>
     /* ===== DAILY MENU HERO ===== */
-    .sm-hero { min-height: 88vh; padding: 100px 0 0; position: relative; overflow: hidden;
+    .sm-hero { min-height: 88vh; padding: 140px 0 40px; position: relative; overflow: hidden;
       background: linear-gradient(135deg, #f8faf5 0%, #e8f5e9 50%, #fff8e1 100%); }
     [data-theme="dark"] .sm-hero { background: linear-gradient(135deg, #121212 0%, #1a2e1a 50%, #1e1800 100%); }
     .sm-blob { position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.30; animation: blobMorph 9s ease-in-out infinite alternate; }
@@ -152,10 +152,43 @@
     .sm-wave { position: absolute; bottom: -1px; left: 0; width: 100%; height: 80px; }
 
     @media (max-width: 900px) {
-      .sm-inner { grid-template-columns: 1fr; text-align: center; }
-      .sm-search { text-align: left; }
-      .sm-cats { justify-content: center; }
-      .sm-nutri-card { position: relative; right: auto; bottom: auto; width: 100%; margin-top: 1.5rem; }
+      .sm-hero { overflow-x: hidden; }
+      .sm-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 2rem;
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
+        padding-bottom: 40px;
+      }
+      .sm-text {
+        order: 1;
+        width: 100%;
+        max-width: 100%;
+        overflow-wrap: break-word;
+        word-break: break-word;
+      }
+      .sm-visual { order: 2; overflow: hidden; width: 100%; }
+      .sm-search { text-align: left; max-width: 100%; }
+      .sm-cats { justify-content: center; flex-wrap: wrap; }
+      .sm-heading { font-size: clamp(1.6rem, 6vw, 2.5rem); word-break: break-word; }
+      .sm-sub { max-width: 100%; }
+      .sm-plate-wrap { animation: none; width: 100%; }
+      .sm-plate-img { max-height: 280px; }
+      .sm-nutri-card {
+        position: relative !important;
+        right: auto !important;
+        bottom: auto !important;
+        width: 100% !important;
+        margin-top: 1.5rem;
+        box-sizing: border-box;
+        animation: none !important;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .sm-meals-grid { grid-template-columns: 1fr !important; }
     }
     </style>
 
@@ -197,7 +230,7 @@
                 </div>
             </div>
 
-            <div class="grid grid-3 reveal">
+            <div class="reveal" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; align-items: stretch;">
                 <!-- Product 1 -->
                 <div class="card">
                     <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&q=80&w=800"
@@ -239,11 +272,11 @@
     <section style="background-color: var(--surface);">
         <div class="container">
             <h2 style="margin-bottom: 3rem;">Weekly Add-ons & Sides</h2>
-            <div class="grid grid-2 reveal">
+            <div class="reveal" style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: stretch;">
                 <div class="card card-horizontal"
-                    style="background: linear-gradient(135deg, rgba(234, 88, 12, 0.1), rgba(22, 163, 74, 0.1));">
-                    <img src="https://images.unsplash.com/photo-1588740822490-d95160c55526?auto=format&fit=crop&q=80&w=300"
-                        style="width: 150px; height: 150px; border-radius: 16px; object-fit: cover;">
+                    style="background: linear-gradient(135deg, rgba(234, 88, 12, 0.1), rgba(22, 163, 74, 0.1)); align-items: flex-start;">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx7LtJWe07pMZ0iO1Q_zq0nBGUIqWwvtqbbpw-zJYRu8ZtGs8BQ4y_Mus&s=10"
+                        style="width: 120px; height: 120px; border-radius: 16px; object-fit: cover; flex-shrink: 0;">
                     <div>
                         <h3>Sweet Cravings Pack</h3>
                         <p style="color: var(--text-muted); margin-bottom: 1rem;">Add homestyle rice kheer or hot gulab jamuns to your weekly deliveries.</p>
@@ -251,11 +284,11 @@
                     </div>
                 </div>
                 <div class="card card-horizontal"
-                    style="background: linear-gradient(135deg, rgba(234, 88, 12, 0.1), rgba(22, 163, 74, 0.1));">
+                    style="background: linear-gradient(135deg, rgba(234, 88, 12, 0.1), rgba(22, 163, 74, 0.1)); align-items: flex-start;">
                     <img src="https://images.unsplash.com/photo-1621263764928-df1444c5e859?auto=format&fit=crop&q=80&w=300"
-                        style="width: 150px; height: 150px; border-radius: 16px; object-fit: cover;">
+                        style="width: 120px; height: 120px; border-radius: 16px; object-fit: cover; flex-shrink: 0;">
                     <div>
-                        <h3>Beverage & Salad Pack</h3>
+                        <h3>Beverage &amp; Salad Pack</h3>
                         <p style="color: var(--text-muted); margin-bottom: 1rem;">Daily fresh mint buttermilk (chaas) and a nutrient-rich garden salad bowl.</p>
                         <span style="font-weight: 800; font-size: 1.5rem; color: var(--secondary);">$12.99/week</span>
                     </div>
@@ -277,16 +310,19 @@
                 <div class="quiz-icons"
                     style="flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem;">
                     <div
-                        style="height: 100px; background: var(--border); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                        style="height: 120px; background: var(--border); border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; text-align: center; padding: 0.5rem;">
                         <i data-lucide="cooking-pot" size="32" style="color: var(--primary);"></i>
+                        <span style="font-size: 0.8rem; font-weight: 600; color: var(--text);">Select Taste</span>
                     </div>
                     <div
-                        style="height: 100px; background: var(--border); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                        style="height: 120px; background: var(--border); border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; text-align: center; padding: 0.5rem;">
                         <i data-lucide="search" size="32" style="color: var(--secondary);"></i>
+                        <span style="font-size: 0.8rem; font-weight: 600; color: var(--text);">Set Calories</span>
                     </div>
                     <div
-                        style="height: 100px; background: var(--border); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                        style="height: 120px; background: var(--border); border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; text-align: center; padding: 0.5rem;">
                         <i data-lucide="check" size="32" style="color: var(--accent);"></i>
+                        <span style="font-size: 0.8rem; font-weight: 600; color: var(--text);">Get Match</span>
                     </div>
                 </div>
             </div>
@@ -296,7 +332,7 @@
     <!-- Section 5: CTA/Info -->
     <section style="background-color: var(--surface);">
         <div class="container">
-            <div class="grid grid-3 reveal">
+            <div class="reveal" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; align-items: stretch;">
                 <div class="card"
                     style="text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 3rem 2rem;">
                     <div

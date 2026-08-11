@@ -99,6 +99,35 @@ h1, h2, h3, h4, h5, h6 {
     padding: 5rem;
 }
 
+.responsive-cta .btn {
+    background-color: white;
+    color: var(--primary);
+    padding: 1rem 3rem;
+    font-size: 1.2rem;
+    transition: var(--transition);
+}
+
+.responsive-cta .btn:hover {
+    background-color: var(--secondary);
+    color: #1B4332;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px -4px rgba(255, 179, 0, 0.45);
+}
+
+.unsure-box .btn {
+    background-color: white;
+    color: var(--secondary);
+    padding: 1rem 2rem;
+    transition: var(--transition);
+}
+
+.unsure-box .btn:hover {
+    background-color: var(--primary);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px -4px rgba(46, 125, 50, 0.35);
+}
+
 @media (max-width: 1024px) {
     .display-1 {
         font-size: 2.5rem !important;
@@ -288,22 +317,31 @@ header {
     background: var(--border);
 }
 
-/* Keep RTL and theme controls the same size in all headers */
-#rtl-toggle,
-#theme-toggle {
-    width: 72px !important;
+/* Keep RTL, theme controls, and login button the same size in all headers and auth pages */
+.header-actions #rtl-toggle,
+.header-actions #theme-toggle,
+.auth-toggles #rtl-toggle,
+.auth-toggles #theme-toggle,
+.header-actions a[href="login.html"] {
+    width: 80px !important;
     height: 44px !important;
     padding: 0.4rem 0.75rem !important;
     border-radius: 12px !important;
     border: 2px solid var(--primary) !important;
+    font-size: 0.95rem !important;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
 }
 
-#theme-toggle {
+.header-actions #theme-toggle,
+.auth-toggles #theme-toggle {
     color: var(--primary) !important;
     background: transparent !important;
 }
 
-#theme-toggle:hover {
+.header-actions #theme-toggle:hover,
+.auth-toggles #theme-toggle:hover {
     background: var(--primary) !important;
     color: white !important;
 }
@@ -618,6 +656,21 @@ footer {
     font-size: 1.05rem;
 }
 
+.footer-cta .btn {
+    background-color: white;
+    color: var(--primary);
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    transition: var(--transition);
+}
+
+.footer-cta .btn:hover {
+    background-color: var(--secondary);
+    color: #1B4332;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px -4px rgba(255, 179, 0, 0.45);
+}
+
 .faq-item {
     background: var(--surface);
     border: 1px solid var(--border);
@@ -779,11 +832,27 @@ footer {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    background: var(--background);
     padding: 2rem;
 }
 
+.auth-toggles {
+    position: fixed;
+    top: 1.5rem;
+    right: 1.5rem;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    z-index: 2000;
+}
+
+[dir="rtl"] .auth-toggles {
+    right: auto;
+    left: 1.5rem;
+}
+
 .auth-card {
+    position: relative;
     background: var(--surface);
     padding: 3rem;
     border-radius: var(--radius-xl);
@@ -804,6 +873,32 @@ footer {
         opacity: 1;
         transform: translateY(0);
     }
+}
+
+/* Auth Input Icons RTL Support */
+[dir="rtl"] .auth-icon-left {
+    left: auto !important;
+    right: 1rem !important;
+}
+
+[dir="rtl"] .auth-icon-right {
+    right: auto !important;
+    left: 1rem !important;
+}
+
+[dir="rtl"] .auth-input-left {
+    padding-left: 1rem !important;
+    padding-right: 3rem !important;
+}
+
+[dir="rtl"] .auth-input-right {
+    padding-right: 1rem !important;
+    padding-left: 3rem !important;
+}
+
+[dir="rtl"] .auth-input-both {
+    padding-left: 3rem !important;
+    padding-right: 3rem !important;
 }
 
 /* Dashboard Specific */
@@ -827,9 +922,29 @@ footer {
     z-index: 100;
 }
 
+.sidebar-logout:hover {
+    background: rgba(239, 68, 68, 0.08) !important;
+    color: #dc2626 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(239, 68, 68, 0.15);
+}
+
 .main-content {
     padding: 2rem;
     margin-left: 280px;
+}
+
+/* RTL Support for Dashboard */
+[dir="rtl"] .sidebar {
+    left: auto;
+    right: 0;
+    border-left: 1px solid var(--border);
+    border-right: none;
+}
+
+[dir="rtl"] .main-content {
+    margin-left: 0;
+    margin-right: 280px;
 }
 
 /* Dashboard Page Layout Overrides (Web View) */
@@ -846,6 +961,11 @@ footer {
         width: calc(100% - 280px);
         z-index: 1000;
         background: var(--surface); /* Make it solid for dashboard */
+    }
+
+    [dir="rtl"] .dashboard-page header {
+        left: auto;
+        right: 280px;
     }
 
     .dashboard-page .nav-container {
@@ -913,6 +1033,45 @@ footer {
 
 .mobile-nav-links a:last-child {
     border-bottom: none;
+}
+
+.mobile-nav-links a.mobile-login-btn {
+    border: 2px solid var(--primary) !important;
+    border-radius: 12px !important;
+    color: var(--primary) !important;
+    font-weight: 700 !important;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center !important;
+    padding: 0.5rem 1.5rem !important;
+    margin-top: 1.5rem !important;
+    background: transparent !important;
+    width: 100% !important;
+    max-width: 250px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    height: 44px !important;
+    font-size: 0.95rem !important;
+    transition: var(--transition) !important;
+}
+
+.mobile-nav-links a.mobile-login-btn:hover {
+    background: var(--primary) !important;
+    color: white !important;
+}
+
+/* Table Contrast Styles */
+table {
+    color: var(--text);
+}
+
+table th {
+    color: var(--text);
+    font-weight: 600;
+}
+
+table td {
+    color: var(--text-muted);
 }
 
 @media (max-width: 1024px) {
@@ -990,6 +1149,11 @@ footer {
         margin-left: 200px;
     }
 
+    [dir="rtl"] .main-content {
+        margin-left: 0;
+        margin-right: 200px;
+    }
+
     .dashboard-grid-2 {
         grid-template-columns: 1fr !important;
     }
@@ -1009,9 +1173,44 @@ footer {
         min-width: 100% !important;
         flex: 1 1 100% !important;
     }
+
+    /* Reduce hero empty space at 1024px */
+    .h1-hero,
+    .h2-hero,
+    .sm-hero,
+    .pl-hero,
+    .ab-hero,
+    .ct-hero {
+        min-height: auto !important;
+        padding-bottom: 40px !important;
+    }
+
+    .h1-hero-inner,
+    .h2-inner,
+    .sm-inner,
+    .pl-inner,
+    .ab-inner,
+    .ct-inner {
+        padding-bottom: 40px !important;
+    }
 }
 
 @media (max-width: 768px) {
+    section {
+        padding: 48px 0 !important;
+    }
+
+    .hero,
+    .h2-hero,
+    .sm-hero,
+    .pl-hero,
+    .ab-hero,
+    .ct-hero {
+        min-height: auto !important;
+        padding-top: 100px !important;
+        padding-bottom: 40px !important;
+    }
+
     .logo {
         font-size: 1.25rem;
         gap: 0.35rem;
@@ -1071,6 +1270,11 @@ footer {
         overflow-x: hidden;
     }
 
+    [dir="rtl"] .main-content {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
     .dashboard-grid-2 {
         grid-template-columns: 1fr !important;
     }
@@ -1093,5 +1297,42 @@ footer {
 
     .hero-content div {
         flex-wrap: wrap;
+    }
+
+    /* Mobile & Tablet Styles for Auth Page Toggles */
+    .auth-toggles {
+        position: fixed !important;
+        top: 1rem !important;
+        right: 1rem !important;
+        left: auto !important;
+        bottom: auto !important;
+        gap: 0.5rem !important;
+    }
+
+    [dir="rtl"] .auth-toggles {
+        right: auto !important;
+        left: 1rem !important;
+    }
+
+    .auth-toggles #rtl-toggle,
+    .auth-toggles #theme-toggle,
+    .header-actions #rtl-toggle,
+    .header-actions #theme-toggle {
+        width: 60px !important;
+        height: 34px !important;
+        font-size: 0.8rem !important;
+        border-radius: 8px !important;
+        padding: 0.25rem 0.5rem !important;
+    }
+
+    .auth-toggles #theme-toggle i,
+    .header-actions #theme-toggle i {
+        width: 16px !important;
+        height: 16px !important;
+    }
+
+    /* Push the auth card down slightly so it does not touch the top-right corner toggles */
+    .auth-card {
+        margin-top: 3.5rem !important;
     }
 }
