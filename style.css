@@ -503,11 +503,15 @@ header {
     .card-horizontal {
         flex-direction: column;
         text-align: center;
+        align-items: center !important;
     }
     .card-horizontal img {
         width: 100% !important;
         max-width: 300px;
         height: auto !important;
+        margin: 0 auto 1.5rem !important;
+        align-self: center !important;
+        display: block !important;
     }
     .flex-responsive {
         flex-direction: column;
@@ -519,6 +523,52 @@ header {
         width: 100%;
     }
     .help-center-btns {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+/* Responsive 3-Column Grid Helper */
+.grid-responsive-3,
+.h2-why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    align-items: stretch;
+}
+
+@media (max-width: 1024px) {
+    .grid-responsive-3,
+    .h2-why-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+/* Contact Page Help Center Image Positioning */
+.help-center-img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    object-position: center 15%;
+    border-radius: 24px;
+    box-shadow: var(--shadow);
+}
+
+@media (max-width: 1024px) {
+    .help-center-img {
+        height: 320px;
+        object-position: center 12%;
+    }
+}
+
+@media (max-width: 768px) {
+    .help-center-img {
+        height: 280px;
+        object-position: center 10%;
+    }
+}
+
+@media (max-width: 600px) {
+    .quiz-icons {
         grid-template-columns: 1fr !important;
     }
 }
@@ -837,18 +887,18 @@ footer {
 }
 
 .auth-toggles {
-    position: fixed;
-    top: 1.5rem;
-    right: 1.5rem;
-    display: flex;
+    position: fixed !important;
+    top: 1.5rem !important;
+    right: 1.5rem !important;
+    display: flex !important;
     gap: 1rem;
     align-items: center;
-    z-index: 2000;
+    z-index: 9999 !important;
 }
 
 [dir="rtl"] .auth-toggles {
-    right: auto;
-    left: 1.5rem;
+    right: auto !important;
+    left: 1.5rem !important;
 }
 
 .auth-card {
@@ -920,6 +970,16 @@ footer {
     display: flex;
     flex-direction: column;
     z-index: 100;
+}
+
+.sidebar .nav-item svg,
+.sidebar .nav-item i,
+.sidebar a svg,
+.sidebar a i {
+    flex-shrink: 0 !important;
+    width: 20px !important;
+    height: 20px !important;
+    display: inline-block !important;
 }
 
 .sidebar-logout:hover {
@@ -1021,6 +1081,13 @@ footer {
     display: flex;
     align-items: center;
     gap: 1rem;
+}
+
+.mobile-nav-links a svg,
+.mobile-nav-links a i {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
 }
 
 .mobile-nav-links a.active {
@@ -1307,6 +1374,7 @@ table td {
         left: auto !important;
         bottom: auto !important;
         gap: 0.5rem !important;
+        z-index: 9999 !important;
     }
 
     [dir="rtl"] .auth-toggles {
