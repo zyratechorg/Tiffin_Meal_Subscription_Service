@@ -181,7 +181,7 @@
 
     .ct-tag { display: inline-block; background: rgba(255,255,255,0.15); color: white; border: 1px solid rgba(255,255,255,0.25); padding: 0.35rem 1rem; border-radius: 50px; font-size: 0.82rem; font-weight: 600; margin-bottom: 1.25rem; animation: fadeSlideUp 0.6s ease both; }
     .ct-heading { font-family: 'Poppins',sans-serif; font-size: clamp(2.2rem,4.5vw,3.8rem); font-weight: 800; color: white; line-height: 1.1; margin-bottom: 1.25rem; animation: fadeSlideUp 0.7s ease 0.1s both; }
-    .ct-accent { color: #FFB300; font-style: italic; }
+    .ct-accent { color: #FFB300; font-style: normal; }
     .ct-desc { font-family: 'Inter',sans-serif; color: rgba(255,255,255,0.85); font-size: 1rem; line-height: 1.8; margin-bottom: 2rem; animation: fadeSlideUp 0.7s ease 0.2s both; }
 
     /* Channels */
@@ -223,10 +223,18 @@
     .ct-wave { position: absolute; bottom: -1px; left: 0; width: 100%; height: 80px; }
 
     @media (max-width: 900px) {
-      .ct-inner { grid-template-columns: 1fr; text-align: center; }
-      .ct-channels { align-items: center; }
-      .ct-channel { justify-content: center; }
+      .ct-inner { grid-template-columns: 1fr; text-align: center; gap: 2.5rem; }
+      .ct-text { display: flex; flex-direction: column; align-items: center; }
+      .ct-channels { align-items: center; width: 100%; max-width: 320px; }
+      .ct-channel { justify-content: flex-start; text-align: left; width: 100%; }
       .ct-sla { justify-content: center; }
+      .ct-map-block { width: 100%; }
+      .ct-map-bg { padding: 1rem; }
+    }
+    @media (max-width: 600px) {
+      .ct-hero { padding: 90px 0 0; min-height: auto; }
+      .ct-inner { padding-bottom: 70px; }
+      .ct-map-block { display: none; }
     }
     </style>
 
