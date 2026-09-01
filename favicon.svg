@@ -1,26 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
-  <!-- Background circle -->
-  <circle cx="32" cy="32" r="32" fill="#2E7D32"/>
-
-  <!-- Tiffin box body (rounded rectangle) -->
-  <rect x="14" y="30" width="36" height="20" rx="5" ry="5" fill="#ffffff"/>
-
-  <!-- Tiffin box lid -->
-  <rect x="12" y="24" width="40" height="9" rx="4" ry="4" fill="#FFB300"/>
-
-  <!-- Lid handle (top grip) -->
-  <rect x="26" y="19" width="12" height="7" rx="3" ry="3" fill="#FFB300"/>
-
-  <!-- Steam lines rising from lid -->
-  <path d="M24 18 Q21 13 24 9" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.85"/>
-  <path d="M32 16 Q29 11 32 7" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.85"/>
-  <path d="M40 18 Q37 13 40 9" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.85"/>
-
-  <!-- Divider line on box body -->
-  <line x1="14" y1="40" x2="50" y2="40" stroke="#E5E7EB" stroke-width="1.2" opacity="0.6"/>
-
-  <!-- Dot detail on box body -->
-  <circle cx="24" cy="45" r="2.5" fill="#FFB300" opacity="0.8"/>
-  <circle cx="32" cy="45" r="2.5" fill="#FF7043" opacity="0.8"/>
-  <circle cx="40" cy="45" r="2.5" fill="#FFB300" opacity="0.8"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 40 40">
+  <defs>
+    <linearGradient id="tbGradPrimary" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2E7D32"/>
+      <stop offset="100%" stop-color="#1B5E20"/>
+    </linearGradient>
+    <linearGradient id="tbGradAccent" x1="0" y1="0" x2="40" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFC107"/>
+      <stop offset="100%" stop-color="#FF7043"/>
+    </linearGradient>
+    <linearGradient id="tbGradLeaf" x1="0" y1="0" x2="10" y2="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A5D6A7"/>
+      <stop offset="100%" stop-color="#4CAF50"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="37" height="37" rx="10" fill="url(#tbGradPrimary)"/>
+  <rect x="10" y="25" width="20" height="6" rx="2.5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <rect x="12" y="27" width="16" height="2" rx="1" fill="url(#tbGradAccent)"/>
+  <rect x="10" y="17.5" width="20" height="6" rx="2.5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <path d="M9.5 14.5C9.5 12.8 10.8 11.5 12.5 11.5H27.5C29.2 11.5 30.5 12.8 30.5 14.5V16.5H9.5V14.5Z" fill="url(#tbGradAccent)"/>
+  <path d="M16 11.5C16 9.5 17.8 8 20 8C22.2 8 24 9.5 24 11.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <path d="M25 5.5C25 5.5 28.5 5.5 29.5 7.5C29.5 7.5 27.5 9.5 25.5 8.5C24.8 7.8 24.5 6.2 25 5.5Z" fill="url(#tbGradLeaf)"/>
 </svg>

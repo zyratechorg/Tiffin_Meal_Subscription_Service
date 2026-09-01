@@ -16,8 +16,30 @@
     <header>
         <div class="container nav-container">
             <a href="index.html" class="logo dashboard-header-logo">
-                <i data-lucide="cooking-pot"></i>
-                TiffinBox
+                <svg class="logo-icon" viewBox="0 0 40 40" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="tbGradPrimaryHDash" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#2E7D32"/>
+                            <stop offset="100%" stop-color="#1B5E20"/>
+                        </linearGradient>
+                        <linearGradient id="tbGradAccentHDash" x1="0" y1="0" x2="40" y2="0" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#FFC107"/>
+                            <stop offset="100%" stop-color="#FF7043"/>
+                        </linearGradient>
+                        <linearGradient id="tbGradLeafHDash" x1="0" y1="0" x2="10" y2="10" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#A5D6A7"/>
+                            <stop offset="100%" stop-color="#4CAF50"/>
+                        </linearGradient>
+                    </defs>
+                    <rect x="1.5" y="1.5" width="37" height="37" rx="10" fill="url(#tbGradPrimaryHDash)"/>
+                    <rect x="10" y="25" width="20" height="6" rx="2.5" fill="#FFFFFF" fill-opacity="0.95"/>
+                    <rect x="12" y="27" width="16" height="2" rx="1" fill="url(#tbGradAccentHDash)"/>
+                    <rect x="10" y="17.5" width="20" height="6" rx="2.5" fill="#FFFFFF" fill-opacity="0.95"/>
+                    <path d="M9.5 14.5C9.5 12.8 10.8 11.5 12.5 11.5H27.5C29.2 11.5 30.5 12.8 30.5 14.5V16.5H9.5V14.5Z" fill="url(#tbGradAccentHDash)"/>
+                    <path d="M16 11.5C16 9.5 17.8 8 20 8C22.2 8 24 9.5 24 11.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M25 5.5C25 5.5 28.5 5.5 29.5 7.5C29.5 7.5 27.5 9.5 25.5 8.5C24.8 7.8 24.5 6.2 25 5.5Z" fill="url(#tbGradLeafHDash)"/>
+                </svg>
+                <span class="logo-text">Tiffin<span class="logo-badge">Box</span></span>
             </a>
             <div class="header-actions">
                 <button id="rtl-toggle" class="btn btn-outline"

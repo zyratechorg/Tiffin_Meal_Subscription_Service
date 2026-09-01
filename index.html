@@ -22,8 +22,30 @@
     <header>
         <div class="container nav-container">
             <a href="index.html" class="logo">
-                <i data-lucide="cooking-pot"></i>
-                TiffinBox
+                <svg class="logo-icon" viewBox="0 0 40 40" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="tbGradPrimaryH" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#2E7D32"/>
+                            <stop offset="100%" stop-color="#1B5E20"/>
+                        </linearGradient>
+                        <linearGradient id="tbGradAccentH" x1="0" y1="0" x2="40" y2="0" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#FFC107"/>
+                            <stop offset="100%" stop-color="#FF7043"/>
+                        </linearGradient>
+                        <linearGradient id="tbGradLeafH" x1="0" y1="0" x2="10" y2="10" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#A5D6A7"/>
+                            <stop offset="100%" stop-color="#4CAF50"/>
+                        </linearGradient>
+                    </defs>
+                    <rect x="1.5" y="1.5" width="37" height="37" rx="10" fill="url(#tbGradPrimaryH)"/>
+                    <rect x="10" y="25" width="20" height="6" rx="2.5" fill="#FFFFFF" fill-opacity="0.95"/>
+                    <rect x="12" y="27" width="16" height="2" rx="1" fill="url(#tbGradAccentH)"/>
+                    <rect x="10" y="17.5" width="20" height="6" rx="2.5" fill="#FFFFFF" fill-opacity="0.95"/>
+                    <path d="M9.5 14.5C9.5 12.8 10.8 11.5 12.5 11.5H27.5C29.2 11.5 30.5 12.8 30.5 14.5V16.5H9.5V14.5Z" fill="url(#tbGradAccentH)"/>
+                    <path d="M16 11.5C16 9.5 17.8 8 20 8C22.2 8 24 9.5 24 11.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M25 5.5C25 5.5 28.5 5.5 29.5 7.5C29.5 7.5 27.5 9.5 25.5 8.5C24.8 7.8 24.5 6.2 25 5.5Z" fill="url(#tbGradLeafH)"/>
+                </svg>
+                <span class="logo-text">Tiffin<span class="logo-badge">Box</span></span>
             </a>
             <nav class="nav-links">
                 <a href="index.html" class="active">Home 1</a>
@@ -82,16 +104,7 @@
           <div class="h1-badge">🚀 Now delivering in 12 cities</div>
 
           <h1 class="h1-heading">
-            <span class="h1-line1 split-reveal">Homestyle Meals,</span><br>
-            <span class="h1-rotate-wrap">
-              <span class="h1-static">Always</span>
-              <span class="h1-rotator" id="h1Rotator">
-                <span class="h1-word active">Fresh.</span>
-                <span class="h1-word">Healthy.</span>
-                <span class="h1-word">Warm.</span>
-                <span class="h1-word">Yours.</span>
-              </span>
-            </span>
+            Homestyle Meals, <span class="h1-accent">Always Fresh, Healthy & Warm.</span>
           </h1>
 
           <p class="h1-sub">
@@ -141,15 +154,6 @@
             </div>
           </div>
 
-          <!-- Floating review card -->
-          <div class="h1-review-card h1-float-a">
-            <div class="h1-stars">★★★★★</div>
-            <p>"Feels exactly like mum's cooking!"</p>
-            <div class="h1-reviewer">
-              <img src="https://i.pravatar.cc/40?u=priya" alt="Priya">
-              <span>Priya S. — Mumbai</span>
-            </div>
-          </div>
 
           <!-- Delivery scooter strip -->
           <div class="h1-scooter-track" aria-hidden="true">
@@ -213,13 +217,8 @@
     /* Left col */
     .h1-text-col { }
     .h1-badge { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(46,125,50,0.12); color: var(--primary); border: 1px solid rgba(46,125,50,0.25); padding: 0.4rem 1rem; border-radius: 50px; font-size: 0.85rem; font-weight: 600; margin-bottom: 1.5rem; animation: fadeSlideUp 0.7s ease both; }
-    .h1-heading { font-family: 'Poppins', sans-serif; font-size: clamp(2.2rem, 4.5vw, 3.8rem); font-weight: 800; line-height: 1.15; margin-bottom: 1.5rem; animation: fadeSlideUp 0.8s ease 0.1s both; }
-    .h1-line1 { color: var(--text); }
-    .h1-rotate-wrap { display: flex; align-items: center; gap: 0.5rem; margin-top: 0.3rem; }
-    .h1-static { color: var(--text); }
-    .h1-rotator { position: relative; display: inline-block; min-width: 150px; height: 1.2em; overflow: hidden; }
-    .h1-word { position: absolute; left: 0; top: 0; color: var(--primary); font-style: italic; opacity: 0; transform: translateY(40px); transition: all 0.5s cubic-bezier(0.4,0,0.2,1); }
-    .h1-word.active { opacity: 1; transform: translateY(0); }
+    .h1-heading { font-family: 'Poppins', sans-serif; font-size: clamp(2rem, 3.8vw, 3.2rem); font-weight: 800; line-height: 1.25; margin-bottom: 1.5rem; color: var(--text); animation: fadeSlideUp 0.8s ease 0.1s both; }
+    .h1-accent { color: var(--primary); font-style: italic; }
     .h1-sub { font-family: 'Inter', sans-serif; font-size: 1.1rem; color: var(--text-muted); line-height: 1.75; margin-bottom: 2.5rem; max-width: 500px; animation: fadeSlideUp 0.8s ease 0.25s both; }
     .h1-cta-row { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 2.5rem; animation: fadeSlideUp 0.8s ease 0.35s both; }
     .h1-ghost-btn { background: transparent; border: 2px solid var(--primary); color: var(--primary); }
@@ -577,8 +576,30 @@
             <div class="footer-grid">
                 <div>
                     <a href="index.html" class="logo" style="margin-bottom: 1.5rem;">
-                        <i data-lucide="cooking-pot"></i>
-                        TiffinBox
+                        <svg class="logo-icon" viewBox="0 0 40 40" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="tbGradPrimaryF" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#2E7D32"/>
+                                    <stop offset="100%" stop-color="#1B5E20"/>
+                                </linearGradient>
+                                <linearGradient id="tbGradAccentF" x1="0" y1="0" x2="40" y2="0" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#FFC107"/>
+                                    <stop offset="100%" stop-color="#FF7043"/>
+                                </linearGradient>
+                                <linearGradient id="tbGradLeafF" x1="0" y1="0" x2="10" y2="10" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#A5D6A7"/>
+                                    <stop offset="100%" stop-color="#4CAF50"/>
+                                </linearGradient>
+                            </defs>
+                            <rect x="1.5" y="1.5" width="37" height="37" rx="10" fill="url(#tbGradPrimaryF)"/>
+                            <rect x="10" y="25" width="20" height="6" rx="2.5" fill="#FFFFFF" fill-opacity="0.95"/>
+                            <rect x="12" y="27" width="16" height="2" rx="1" fill="url(#tbGradAccentF)"/>
+                            <rect x="10" y="17.5" width="20" height="6" rx="2.5" fill="#FFFFFF" fill-opacity="0.95"/>
+                            <path d="M9.5 14.5C9.5 12.8 10.8 11.5 12.5 11.5H27.5C29.2 11.5 30.5 12.8 30.5 14.5V16.5H9.5V14.5Z" fill="url(#tbGradAccentF)"/>
+                            <path d="M16 11.5C16 9.5 17.8 8 20 8C22.2 8 24 9.5 24 11.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M25 5.5C25 5.5 28.5 5.5 29.5 7.5C29.5 7.5 27.5 9.5 25.5 8.5C24.8 7.8 24.5 6.2 25 5.5Z" fill="url(#tbGradLeafF)"/>
+                        </svg>
+                        <span class="logo-text">Tiffin<span class="logo-badge">Box</span></span>
                     </a>
                     <p style="color: var(--text-muted);">Healthy, fresh, and hygienic home-cooked meal delivery service. Bringing the comfort of home food straight to your table.</p>
                     <div style="display: flex; gap: 0.75rem; margin-top: 1.5rem;">
